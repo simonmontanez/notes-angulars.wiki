@@ -16,3 +16,14 @@ http://yeoman.io/
 ``` 
 npm install -g yo bower grunt-cli gulp
 ``` 
+
+Angular generator
+
+``` 
+npm install -g generator-angular
+
+mkdir iniciando-angular && cd $_
+yo angular iniciando-angular
+
+``` 
+
