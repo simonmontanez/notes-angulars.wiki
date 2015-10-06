@@ -27,3 +27,9 @@ yo angular iniciando-angular
 
 ``` 
 
+Git
+
+```
+apt-get install git
+
+```
